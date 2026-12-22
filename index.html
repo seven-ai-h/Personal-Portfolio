@@ -165,7 +165,7 @@
       </div>
       <div class="projects-grid">
 
-        <!-- Spam/Ham Classifier -->
+        <!-- SMS Spam Classifier -->
         <div class="project-card glass-card reveal-up" data-tilt>
           <div class="project-glow"></div>
           <div class="project-header">
@@ -176,14 +176,14 @@
               </a>
             </div>
           </div>
-          <h3 class="project-name">Spam/Ham Classifier</h3>
-          <p class="project-desc">Binary NLP classifier detecting spam vs. legitimate emails.</p>
+          <h3 class="project-name">SMS Spam Classifier</h3>
+          <p class="project-desc">Binary NLP classifier separating spam from legitimate texts in a public dataset of <strong>5,500+ SMS messages</strong>.</p>
           <ul class="project-highlights">
-            <li>Preprocessing with tokenization, stop word removal, and TF-IDF, reducing text noise by <strong>40%</strong></li>
-            <li>Random Forest with hyperparameter tuning: <strong>92.3% accuracy</strong>, <strong>0.90 F1 score</strong></li>
+            <li>Engineered <strong>21 features</strong> from keywords, punctuation, message length, and URL, number, and currency flags</li>
+            <li>Logistic regression: <strong>97.2% accuracy</strong> in 10-fold cross-validation; <strong>97.9% accuracy</strong>, 0.96 precision, and 0.88 recall on held-out validation data</li>
           </ul>
           <div class="project-tech">
-            <span>Python</span><span>scikit-learn</span><span>NLP</span><span>TF-IDF</span><span>Random Forest</span>
+            <span>Python</span><span>scikit-learn</span><span>pandas</span><span>NLP</span><span>Logistic Regression</span>
           </div>
         </div>
 
