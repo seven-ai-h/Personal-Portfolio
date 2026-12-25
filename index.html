@@ -221,13 +221,13 @@
             </div>
           </div>
           <h3 class="project-name">TrendSignal</h3>
-          <p class="project-desc">End-to-end ML pipeline ingesting <strong>6 live data sources</strong> across 10 equities and cryptocurrencies, with deduplication into a SQLAlchemy/SQLite store and a 24-hour automated scheduler.</p>
+          <p class="project-desc">Airflow pipeline that loads <strong>5 years</strong> of real prices and Hacker News headlines for 10 stocks and cryptocurrencies into PostgreSQL, then tests whether news sentiment helps predict next-day returns.</p>
           <ul class="project-highlights">
-            <li><strong>16 features</strong> (sentiment, momentum, cross-sectional); benchmarked 3 models including Random Forest and a PyTorch LSTM on a leakage-free temporal split</li>
-            <li>Evaluated with Sharpe ratio and drawdown backtesting; Streamlit dashboard with explainable BUY/HOLD/SELL signals</li>
+            <li><strong>18 features</strong> (sentiment, time series trend, collaborative filtering, price momentum), with data checks that stop the run before bad data reaches a model</li>
+            <li>Compared 9 models on a validation year, then tested the top 3 on an unseen year with month-by-month retraining; found no clear edge over the baseline</li>
           </ul>
           <div class="project-tech">
-            <span>Python</span><span>PyTorch</span><span>scikit-learn</span><span>SQLAlchemy</span><span>Streamlit</span>
+            <span>Python</span><span>Airflow</span><span>PostgreSQL</span><span>PyTorch</span><span>scikit-learn</span><span>Streamlit</span>
           </div>
         </div>
 
